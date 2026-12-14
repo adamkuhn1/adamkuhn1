@@ -7,9 +7,10 @@
 I'm a software engineer finishing a B.S. in computer science, with a minor in applied
 artificial intelligence, at Central Michigan University (May 2027).
 
-In summer 2026 I interned at Apple, on Commerce's Media Platform Tools & Automation team.
-I built and shipped a React app that combines several QA signals into one release-risk
-score, adds insights to pull requests, and sends a daily brief on what to test first.
+In summer 2026 I was a software engineering intern at Apple on the Media Platform Tools &
+Automation team. I built and deployed an internal React platform that scores release risk
+from pull-request, code-review and testing data; Commerce engineering and QA teams used it
+to find risky changes and decide where to focus testing.
 
 Most of my own projects start with a question I want a measured answer to. Each repository
 below says what was tested, on what data, and where it falls short.
@@ -23,8 +24,14 @@ below says what was tested, on what data, and where it falls short.
 </picture>
 
 **[IssuePilot](https://github.com/adamkuhn1/IssuePilot)**&nbsp;&nbsp;<sub>Python, PyTorch, Transformers, ONNX Runtime, GitHub Actions</sub><br>
-A GitHub Action that labels new issues as bug, feature or question with a fine-tuned DistilBERT on the runner's CPU. Its confidence is calibrated, so it declines to guess when unsure: on maintainer-labelled issues from 11 repositories it never trained on, 39 of the 41 labels it applied were correct.
+A GitHub Action that labels new issues as bug, feature or question with a fine-tuned DistilBERT on the runner's CPU, and leaves an issue alone when its calibrated confidence is too low.
 <br clear="left">
+
+Evaluated only on repositories excluded from training: macro-F1 0.72 on 227 issues from 11
+repositories it never saw (95% CI 0.66–0.78), against 0.63 for a TF-IDF baseline, and 0.71 on
+5,399 issues from 3 repositories held out from this model. About one prediction in four is
+wrong on a new repository, so labelling is opt-in: in balanced mode it labelled 36% of
+maintainer-triaged issues, and 39 of those 41 labels were correct.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/showboat-dark.svg">
@@ -61,8 +68,8 @@ Turns a photo into a LEGO model made only of real parts, with a 3D viewer and pr
 Also on GitHub: [Access OS](https://github.com/adamkuhn1/access-os), a Chrome side-panel
 agent that operates websites by voice for people who can't use a mouse or keyboard.
 
-At Central Michigan I helped launch CentralAI, an organization that brings AI and computer
-science students together with business and finance majors.
+At Central Michigan I helped launch CentralAI, an interdisciplinary AI and computer science
+organization that connects technical students with business and finance majors.
 
 I'm looking for software engineering and applied AI roles starting in 2027. You can reach me
 at [kuhn1aj@cmich.edu](mailto:kuhn1aj@cmich.edu), on
