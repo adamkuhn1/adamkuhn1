@@ -68,7 +68,7 @@ Turns a photo into a LEGO model made only of real parts, with a 3D viewer and pr
 Also on GitHub: [Access OS](https://github.com/adamkuhn1/access-os), a Chrome side-panel
 agent that operates websites by voice for people who can't use a mouse or keyboard.
 
-At Central Michigan I helped launch CentralAI, an interdisciplinary AI and computer science
+At Central Michigan I am a member of CentralAI, an interdisciplinary AI and computer science
 organization that connects technical students with business and finance majors.
 
 I'm looking for software engineering and applied AI roles starting in 2027. You can reach me
