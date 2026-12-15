@@ -30,8 +30,8 @@ A GitHub Action that labels new issues as bug, feature or question with a fine-t
 Evaluated only on repositories excluded from training: macro-F1 0.72 on 227 issues from 11
 repositories it never saw (95% CI 0.66–0.78), against 0.63 for a TF-IDF baseline, and 0.71 on
 5,399 issues from 3 repositories held out from this model. About one prediction in four is
-wrong on a new repository, so labelling is opt-in: in balanced mode it labelled 36% of
-maintainer-triaged issues, and 39 of those 41 labels were correct.
+wrong on a new repository, so labelling is opt-in. In balanced mode, on two independent sets of
+new repositories, it labelled 29–36% of issues and 89–95% of those labels were correct.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/showboat-dark.svg">
@@ -39,7 +39,7 @@ maintainer-triaged issues, and 39 of those 41 labels were correct.
   <img align="left" width="96" alt="" src="assets/showboat-light.svg">
 </picture>
 
-**[Showboat](https://github.com/adamkuhn1/showboat)**&nbsp;&nbsp;<sub>TypeScript, React, Canvas, Web Workers</sub><br>
+**[Showboat](https://github.com/adamkuhn1/showboat)**&nbsp;&nbsp;<sub>TypeScript, React, Canvas, Web Workers&nbsp;·&nbsp;[play it](https://showboat-zeta.vercel.app)</sub><br>
 Eight-ball in the browser against an AI that prefers bank shots, but plays one only after it has gone in under simulation. An event-based physics engine solves for each next collision, and a 545-parameter network trained in TypeScript picks which shots get simulated.
 <br clear="left">
 
@@ -72,6 +72,6 @@ At Central Michigan I helped launch CentralAI, an interdisciplinary AI and compu
 organization that connects technical students with business and finance majors.
 
 I'm looking for software engineering and applied AI roles starting in 2027. You can reach me
-at [kuhn1aj@cmich.edu](mailto:kuhn1aj@cmich.edu), on
+at [adamjkuhn12@gmail.com](mailto:adamjkuhn12@gmail.com), on
 [LinkedIn](https://www.linkedin.com/in/adam-kuhncmich/), or through my portfolio at
 [adamkuhn.vercel.app](https://adamkuhn.vercel.app).
