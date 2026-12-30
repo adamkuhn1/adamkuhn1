@@ -226,7 +226,21 @@ def mark_brickit(c):
     return out
 
 
+def mark_accessos(c):
+    """Speech on the left; one control found on the page and pressed."""
+    out = ""
+    for x, half in [(8, 5), (15, 12), (22, 19), (29, 9), (36, 4)]:
+        out += line([(x, 48 - half), (x, 48 + half)], c["accent"], 3)
+    out += (f'<rect x="48" y="14" width="42" height="68" rx="3" '
+            f'stroke="{c["muted"]}" stroke-width="1.2"/>')
+    for y, wdt in [(26, 28), (36, 20), (70, 24)]:
+        out += line([(55, y), (55 + wdt, y)], c["faint"], 3)
+    out += f'<rect x="55" y="46" width="26" height="13" rx="2" fill="{c["ink"]}"/>'
+    return out
+
+
 MARKS = {
+    "access-os": ("Access OS: speech, and the control on the page it presses", mark_accessos),
     "issuepilot": ("IssuePilot: confidence for four issues against a labelling threshold", mark_issuepilot),
     "showboat": ("Showboat: a bank shot into a corner pocket", mark_showboat),
     "27b": ("27B: a building footprint with a view cone off each facade", mark_27b),
