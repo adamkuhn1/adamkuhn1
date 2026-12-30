@@ -6,8 +6,7 @@
 
 I'm a software engineer finishing a B.S. in computer science, with a minor in applied
 artificial intelligence, at Central Michigan University (May 2027). I'm looking for a full-time
-role from June 2027 in applied AI, forward deployed or product engineering, ideally in New York
-or Chicago.
+role from June 2027 in applied AI, forward deployed or product engineering.
 
 In summer 2026 I was a software engineering intern at Apple on the Media Platform Tools &
 Automation team. I owned an internal React platform that scores release risk from pull-request,
