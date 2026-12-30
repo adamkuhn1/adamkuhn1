@@ -62,7 +62,7 @@ Eight-ball in the browser against an AI that prefers bank shots, but plays one o
 </picture>
 
 **[Access OS](https://github.com/adamkuhn1/access-os)**&nbsp;&nbsp;<sub>TypeScript, React, Chrome extension, Claude API</sub><br>
-A Chrome side-panel agent that works websites by voice, for people who can't use a mouse or keyboard. It has hard limits on steps, page loads and retries, reads fields back after typing, and only quotes evidence that's really on the page. Built at a hackathon, and not yet measured.
+A Chrome side-panel agent that works websites by voice, for people who can't use a mouse or keyboard. It has hard limits on steps, page loads and retries, reads fields back after typing, and only quotes evidence that's really on the page. It hasn't been measured yet.
 <br clear="left">
 
 <picture>
